@@ -81,6 +81,48 @@ customElements.define("site-footer", SiteFooter);
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  const specialty = document.querySelector("[data-rotating-specialty]");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (specialty && !prefersReducedMotion) {
+    const phrases = [
+      "production AI systems",
+      "backend engineering",
+      "cloud workflows",
+      "applied machine learning",
+    ];
+    let phraseIndex = 0;
+    let characterIndex = phrases[phraseIndex].length;
+    let deleting = true;
+
+    const typeNextCharacter = () => {
+      if (document.hidden) {
+        window.setTimeout(typeNextCharacter, 500);
+        return;
+      }
+
+      const phrase = phrases[phraseIndex];
+      characterIndex += deleting ? -1 : 1;
+      specialty.textContent = phrase.slice(0, characterIndex);
+
+      if (deleting && characterIndex === 0) {
+        deleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        window.setTimeout(typeNextCharacter, 250);
+        return;
+      }
+
+      if (!deleting && characterIndex === phrases[phraseIndex].length) {
+        deleting = true;
+        window.setTimeout(typeNextCharacter, 1800);
+        return;
+      }
+
+      window.setTimeout(typeNextCharacter, deleting ? 38 : 58);
+    };
+
+    window.setTimeout(typeNextCharacter, 1800);
+  }
+
   const form = document.querySelector("[data-google-form]");
   const status = document.querySelector("#form-status");
   const responseFrame = document.querySelector(".form-response-frame");

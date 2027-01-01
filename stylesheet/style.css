@@ -63,6 +63,9 @@ button, input, textarea { font: inherit; }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 { max-width: 13ch; margin-bottom: var(--space-6); font-size: var(--text-display); font-weight: 600; letter-spacing: -.065em; line-height: 1.08; }
 .hero-description { max-width: 42rem; margin-bottom: var(--space-6); color: var(--color-muted); font-size: var(--text-lead); line-height: 1.6; }
+.hero-specialty { width: fit-content; max-width: 100%; min-height: 1.8em; margin: calc(var(--space-4) * -1) 0 var(--space-6); color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; }
+.typing-caret { display: inline-block; width: 1px; height: 1.05em; margin-left: .12rem; transform: translateY(.16em); background: var(--color-accent); animation: caret-blink 900ms steps(2, start) infinite; }
+@keyframes caret-blink { to { visibility: hidden; } }
 .current-focus { display: flex; align-items: center; gap: .65rem; margin-bottom: var(--space-8); color: var(--color-muted); font-size: var(--text-sm); }
 .status-dot { width: .48rem; height: .48rem; flex: 0 0 auto; border-radius: 50%; background: #24855b; box-shadow: 0 0 0 3px #24855b1c; }
 .link-row, .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }

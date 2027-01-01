@@ -1,144 +1,27 @@
-
-<html lang="en" data-bs-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Sahil's Portfolio</title>
-    
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-
-    <!-- Shared CSS -->
-    <link rel="stylesheet" href="./stylesheet/style.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected software engineering, cloud infrastructure, and applied AI projects by Sahil Bodke.">
+  <meta name="theme-color" content="#f7f8fa"><link rel="icon" href="data:,">
+  <title>Projects — Sahil Bodke</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./stylesheet/style.css"><link rel="stylesheet" href="./stylesheet/responsive.css"><script src="./stylesheet/site.js" defer></script>
 </head>
 <body>
-
-    <!-- Header (Same as index.html) -->
-    <header>
-        <nav class="navbar navbar-expand-lg fixed-top custom-nav">
-            <div class="container">
-                <a class="navbar-brand fs-4" href="index.html">Sahil Portfolio</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="projects.html">Projects</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact Me</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <main class="container" style="padding-top: 100px;">
-        <!-- Projects Section -->
-        <section class="projects-section my-5">
-            <h1 class="text-center mb-5">My Projects</h1>
-            <div class="row gy-4">
-
-                <!-- Project Card 1 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 project-card">
-                        <img src="./public/api_dev_proj.png" class="card-img-top" alt="Project 1 Placeholder">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">API Development</h5>
-                            <p class="card-text">A robust RESTful API built with FastAPI and Python, featuring user authentication, CRUD operations, and PostgreSQL integration. Implements best practices for API security and documentation</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/SahilBodke/FastAPI-development" target="_blank" class="btn btn-outline-light">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 2 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 project-card">
-                        <img src="./public/mern_proj.jpg" class="card-img-top" alt="Project 2 Placeholder">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">MERN Stack</h5>
-                            <p class="card-text">A full-stack food delivery application built using MongoDB, Express.js, React, and Node.js. Features  user authentication, and a responsive dashboard for restaurants</p>
-                             <div class="mt-auto">
-                                <a href="https://github.com/SahilBodke/food-delivery-app" target="_blank" class="btn btn-outline-light">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 3 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 project-card">
-                        <img src="./public/ar_thumbnail.png" class="card-img-top" alt="Project 3 Placeholder">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Augmented Reality</h5>
-                            <p class="card-text">An interactive AR application that overlays 3D models onto real-world markers using computer vision techniques. Built with OpenCV and Python, featuring real-time object detection and tracking</p>
-                             <div class="mt-auto">
-                                <a href="https://www.youtube.com/watch?v=KATV7-3OnCw" target="_blank" class="btn btn-outline-light">Youtube</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                 <!-- Add more project cards as needed -->
-
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer (Same as index.html) -->
-    <footer class="footer-bg py-5 mt-5">
-        <div class="container">
-            <div class="row text-center text-md-start">
-                <div class="col-md-4 mb-4">
-                    <h3>Sahil's Developer Portfolio</h3>
-                </div>
-                <div class="col-md-2 col-6 mb-4">
-                    <h5>Links</h5>
-                    <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
-                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
-                        <li><a href="projects.html" class="text-white text-decoration-none">Projects</a></li>
-                        <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-3 col-6 mb-4">
-                    <h5>Socials</h5>
-                     <ul class="list-unstyled">
-                        <li><a href="https://github.com/SahilBodke" target="_blank" class="text-white text-decoration-none">GitHub</a></li>
-                        <li><a href="https://www.linkedin.com/in/sahil-bodke2000/" target="_blank" class="text-white text-decoration-none">LinkedIn</a></li>
-                        <li><a href="#" class="text-white text-decoration-none">Twitter</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-3 col-12 mb-4">
-                    <h5>Contact</h5>
-                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-white text-decoration-none">sahil2000bodke@gmail.com</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="text-center text-body-secondary mt-4">
-                Copyright &copy; www.sahilportfolio.com | All rights reserved
-            </div>
-        </div>
-    </footer>
-
-    <!-- Bootstrap JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <site-header></site-header>
+  <main id="main" class="container page-main">
+    <header class="page-intro"><p class="section-kicker">Selected work</p><h1>Projects and systems</h1><p class="intro-copy">A selection spanning production services, cloud workflows, and applied computing. Each project reflects a different problem; the common thread is making complex work more dependable.</p></header>
+    <section class="work-list project-list" aria-label="Projects">
+      <article class="work-entry project-entry"><div class="work-meta"><img class="project-image" src="./public/api_dev_proj.png" alt="API development project interface" width="600" height="350" fetchpriority="high"><h2>API development</h2><p>FastAPI · Personal project</p><a class="text-link" href="https://github.com/SahilBodke/FastAPI-development" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div><div class="work-detail"><p>A REST API built with FastAPI and Python, with user authentication, CRUD operations, and PostgreSQL integration.</p><ul><li>Implemented JWT authentication and role-based access.</li><li>Containerized the application with Docker and configured NGINX as a reverse proxy.</li><li>Set up GitHub Actions workflows for automated build, test, and deployment.</li></ul><ul class="tag-list" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>NGINX</li></ul></div></article>
+      <article class="work-entry project-entry"><div class="work-meta"><img class="project-image" src="./public/mern_proj.jpg" alt="Food delivery application project" width="600" height="350" loading="lazy" decoding="async"><h2>Food delivery application</h2><p>MERN stack · Personal project</p><a class="text-link" href="https://github.com/SahilBodke/food-delivery-app" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div><div class="work-detail"><p>A full-stack food delivery application built with MongoDB, Express, React, and Node.js.</p><ul><li>Includes user authentication and a dashboard for restaurants.</li><li>Responsive interface for browsing and managing the food delivery workflow.</li></ul><ul class="tag-list" aria-label="Technologies"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul></div></article>
+      <article class="work-entry project-entry"><div class="work-meta"><img class="project-image" src="./public/ar_thumbnail.png" alt="Augmented reality project preview" width="600" height="350" loading="lazy" decoding="async"><h2>Marker-based augmented reality</h2><p>Computer vision · Personal project</p><a class="text-link" href="https://www.youtube.com/watch?v=KATV7-3OnCw" target="_blank" rel="noopener noreferrer">Watch project video <span aria-hidden="true">↗</span></a></div><div class="work-detail"><p>An interactive AR application that places 3D models in the camera view using real-world markers.</p><ul><li>Used computer vision techniques for real-time marker detection and tracking.</li><li>Built with OpenCV and Python.</li></ul><ul class="tag-list" aria-label="Technologies"><li>OpenCV</li><li>Python</li><li>Computer vision</li></ul></div></article>
+      <article class="work-entry project-entry"><div class="work-meta"><h2>Fish robot modeling and pose estimation</h2><p>NITS · Research assistant · 2021</p></div><div class="work-detail"><p>University research on modeling and pose estimation for a fish robot. The work was presented at the 2021 International Symposium of Asian Control Association on Intelligent Robotics and Industrial Automation (IRIA).</p></div></article>
+      <article class="work-entry project-entry"><div class="work-meta"><img class="project-image" src="./public/nugenix.png" alt="Nugenix Robotics logo" width="300" height="300" loading="lazy" decoding="async"><h2>SUMMIT-XL-GEN mobile manipulator</h2><p>Nugenix Robotics · Robotics intern · 2021</p></div><div class="work-detail"><p>Worked on testing and validation of the mobile manipulator robot’s hardware and software systems.</p></div></article>
+    </section>
+  </main>
+  <site-footer></site-footer>
 </body>
 </html>

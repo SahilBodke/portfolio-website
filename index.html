@@ -1,216 +1,81 @@
-<!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sahil - Developer Portfolio</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-
-    <!-- Shared CSS -->
-    <link rel="stylesheet" href="./stylesheet/style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sahil Bodke is a software engineer building production AI systems, backend services, and cloud workflows.">
+  <meta name="theme-color" content="#f7f8fa">
+  <link rel="icon" href="data:,">
+  <title>Sahil Bodke — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./stylesheet/style.css">
+  <link rel="stylesheet" href="./stylesheet/responsive.css">
+  <script src="./stylesheet/site.js" defer></script>
 </head>
-
 <body>
-
-    <!-- Header -->
-    <header>
-        <nav class="navbar navbar-expand-lg fixed-top custom-nav">
-            <div class="container">
-                <a class="navbar-brand fs-4" href="index.html">Sahil Portfolio</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="projects.html">Projects</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact Me</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <!-- First Section (Hero) -->
-        <section class="firstSection container text-center text-lg-start">
-            <div class="row align-items-center min-vh-100 pt-5">
-                <div class="col-lg-6">
-                    <div class="fs-2">Hey, I'm <span class="text-cyan">Sahil</span></div>
-                    <div class="fs-4">I am a passionate developer</div>
-                    <div>working at the intersection of</div>
-                    <span id="element" class="fs-4"></span>
-                    <div class="buttons mt-4">
-                        <a href="./public/Sahil_Bodke_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">Download Resume</a>
-                        <!-- <button class="btn btn-outline-light btn-lg ms-2">Visit GitHub</button> -->
-                    </div>
-                </div>
-                <div class="col-lg-6 mt-5 mt-lg-0">
-                    <img src="./public/bg_v3.png" alt="Developer illustration" class="img-fluid">
-                </div>
-            </div>
-        </section>
-
-        <hr class="custom-hr">
-
-        <!-- Second Section (Experience) -->
-        <section class="secondSection container my-5">
-            <h1 class="text-center mb-5">Experience</h1>
-            <div class="row gy-4">
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 experience-card">
-                        <div class="card-body text-center">
-                             <img src="./public/swe.png" alt="Software Engineer icon" class="experience-img">
-                            <h5 class="card-title mt-3">Software Engineer</h5>
-                             <h6 class="card-subtitle mb-2 text-body-secondary">(Long Health - 2026)</h6>
-                            <p class="card-text">
-                                Working on LLM-powered document intelligence platform for healthcare using RAG, prompt engineering techniques to process and analyze large volumes of unstructured data
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 experience-card">
-                        <div class="card-body text-center">
-                             <img src="./public/swe.png" alt="Software Engineer icon" class="experience-img">
-                            <h5 class="card-title mt-3">Software Engineer</h5>
-                             <h6 class="card-subtitle mb-2 text-body-secondary">(UniBio Intelligence - 2025)</h6>
-                            <p class="card-text">
-                                Working on cutting edge Agentic AI and Cloud infrastructure for building AI native applications
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 experience-card">
-                        <div class="card-body text-center">
-                             <img src="./public/ampersand.jpg" alt="Ampersand logo" class="experience-img">
-                            <h5 class="card-title mt-3">ML Engineer Co-op</h5>
-                             <h6 class="card-subtitle mb-2 text-body-secondary">(Ampersand Biomedicines - 2025)</h6>
-                            <p class="card-text">
-                                As an ML Engineer, I worked on building AWS infrastructure, training and deploying Gen AI models for protein analysis
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 experience-card">
-                        <div class="card-body text-center">
-                             <img src="./public/ampersand.jpg" alt="Ampersand logo" class="experience-img">
-                            <h5 class="card-title mt-3">AI/Data Engineer Co-op</h5>
-                             <h6 class="card-subtitle mb-2 text-body-secondary">(Ampersand Biomedicines - 2024)</h6>
-                            <p class="card-text">
-                                As an AI/Data Engineer, I worked on building scalable AWS infrastructure and pipelines for processing large datasets
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 experience-card">
-                        <div class="card-body text-center">
-                            <img src="./public/nugenix.png" alt="Nugenix logo" class="experience-img">
-                            <h5 class="card-title mt-3">Robotics Intern</h5>
-                             <h6 class="card-subtitle mb-2 text-body-secondary">(Nugenix Robotics- 2021)</h6>
-                            <p class="card-text">
-                                Worked as a robotics intern on SUMMIT-XL-GEN mobile manipulator robot. Carried out testing and validation of the robot's hardware and software systems
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 experience-card">
-                        <div class="card-body text-center">
-                            <img src="./public/nits.png" alt="NITS logo" class="experience-img">
-                            <h5 class="card-title mt-3">Research Assistant</h5>
-                            <h6 class="card-subtitle mb-2 text-body-secondary">(NITS - 2021)</h6>
-                            <p class="card-text">
-                                Worked as a research assistant at my University on the modeling and pose estimation of a fish robot. Published a paper at IRIA 2021 conference
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer-bg py-5 mt-5">
-        <div class="container">
-            <div class="row text-center text-md-start">
-                <div class="col-md-4 mb-4">
-                    <h3>Sahil's Developer Portfolio</h3>
-                </div>
-                <div class="col-md-2 col-6 mb-4">
-                    <h5>Links</h5>
-                    <ul class="list-unstyled">
-                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
-                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
-                        <li><a href="projects.html" class="text-white text-decoration-none">Projects</a></li>
-                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-3 col-6 mb-4">
-                    <h5>Socials</h5>
-                     <ul class="list-unstyled">
-                        <li><a href="https://github.com/SahilBodke" target="_blank" class="text-white text-decoration-none">GitHub</a></li>
-                        <li><a href="https://www.linkedin.com/in/sahil-bodke2000/" target="_blank" class="text-white text-decoration-none">LinkedIn</a></li>
-                        <li><a href="#" class="text-white text-decoration-none">Twitter</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-3 col-12 mb-4">
-                    <h5>Contact</h5>
-                     <ul class="list-unstyled">
-                        <li><a href="#" class="text-white text-decoration-none">sahil2000bodke@gmail.com</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="text-center text-body-secondary mt-4">
-                <!-- Copyright &copy; sahilbodke.github.io/portfolio-website | All rights reserved -->
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <site-header></site-header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-name">Sahil Bodke <span>Software Engineer</span></p>
+        <h1 id="hero-title">I build production software for complex, data-heavy work.</h1>
+        <p class="hero-description">Across AI applications, backend systems, cloud infrastructure, and applied machine learning, I turn demanding workflows into dependable software.</p>
+        <p class="current-focus"><span class="status-dot" aria-hidden="true"></span> Currently building document intelligence systems at Long Health</p>
+        <div class="link-row" aria-label="Professional links">
+          <a class="text-link" href="https://github.com/SahilBodke" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/sahil-bodke2000/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="mailto:sahil2000bodke@gmail.com">Email</a>
+          <a class="text-link" href="./public/Sahil_Bodke_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume <span aria-hidden="true">↗</span></a>
         </div>
-    </footer>
+      </div>
+      <aside class="hero-aside" aria-label="Engineering focus">
+        <p class="aside-title">Engineering focus</p>
+        <ul class="focus-list"><li>Production AI systems</li><li>Backend and APIs</li><li>Cloud workflows</li><li>Applied machine learning</li></ul>
+        <p class="aside-note">From research workloads to systems used in production.</p>
+      </aside>
+    </section>
 
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="section-kicker">Selected work</p><h2 id="work-title">Systems built for real workloads</h2></div><a class="text-link section-action" href="projects.html">View all projects <span aria-hidden="true">↗</span></a></div>
+      <div class="work-list">
+        <article class="work-entry">
+          <div class="work-meta"><h3>Document intelligence for physician workflows</h3><p>Long Health · Software Engineer</p><p class="mono">2026 — Present</p></div>
+          <div class="work-detail"><p>Building an AI-powered document intelligence system that uses AWS Textract OCR, retrieval-augmented generation, and LLMs to extract structured patient information and generate summaries from unstructured records.</p><ul><li>Engineered a prompt pipeline processing more than 500 patient records per day.</li><li>Resume-reported impact: over 90% less manual physician review time and about 30% fewer structured data errors.</li></ul><ul class="tag-list" aria-label="Technologies"><li>AWS Textract</li><li>RAG</li><li>LLMs</li></ul></div>
+        </article>
+        <article class="work-entry">
+          <div class="work-meta"><h3>Cloud services for computational research</h3><p>UniBio Intelligence · Software Engineer</p><p class="mono">2025 — 2026</p></div>
+          <div class="work-detail"><p>Designed and built FastAPI backend services on Azure for containerized computational workflows supporting concurrent, multi-tenant research workloads.</p><ul><li>Migrated legacy OpenAPI workflows to Model Context Protocol (MCP), enabling LLM-native workflow execution.</li><li>Deployed containerized services through CI/CD pipelines, shortening release cycles and reducing environment-specific failures.</li></ul><ul class="tag-list" aria-label="Technologies"><li>FastAPI</li><li>Azure</li><li>Docker</li><li>MCP</li></ul></div>
+        </article>
+        <article class="work-entry">
+          <div class="work-meta"><h3>Cloud pipelines for biological data</h3><p>Ampersand Biomedicines · Engineering Co-ops</p><p class="mono">2024 — 2025</p></div>
+          <div class="work-detail"><p>Worked across AI/data engineering and machine learning roles to support large-scale biological data processing on AWS.</p><ul><li>Built containerized AWS Batch workloads for long-running genomics jobs and automated recurring infrastructure provisioning.</li><li>Architected reproducible pipelines using Docker, S3, Batch, and Lambda; resume-reported distributed processing improvements reduced memory use and operating cost by 50%.</li></ul><ul class="tag-list" aria-label="Technologies"><li>AWS Batch</li><li>S3</li><li>Lambda</li><li>Docker</li></ul></div>
+        </article>
+      </div>
+    </section>
 
-    <!-- Typed.js for the animation -->
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script>
-        var typed = new Typed('#element', {
-            strings: ['Software Engineering', 'Robotics', 'Artificial Intelligence', 'Cloud Computing'],
-            typeSpeed: 50,
-            loop: true,
-        });
-    </script>
+    <section class="section container" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="section-kicker">Experience</p><h2 id="experience-title">A path through software, data, and robotics</h2></div><a class="text-link section-action" href="about.html#experience">Full background <span aria-hidden="true">↗</span></a></div>
+      <div class="timeline compact-timeline">
+        <article class="timeline-entry"><div class="timeline-date">2026 — Present</div><div><h3>Software Engineer <span>· Long Health</span></h3><p>AI-powered document intelligence for physician workflows.</p></div></article>
+        <article class="timeline-entry"><div class="timeline-date">2025 — 2026</div><div><h3>Software Engineer <span>· UniBio Intelligence</span></h3><p>Azure backend services and LLM-native research workflows.</p></div></article>
+        <article class="timeline-entry"><div class="timeline-date">2024 — 2025</div><div><h3>Engineering Co-op <span>· Ampersand Biomedicines</span></h3><p>Cloud infrastructure, data pipelines, and biological compute workloads.</p></div></article>
+        <article class="timeline-entry"><div class="timeline-date">2021</div><div><h3>Robotics and research <span>· Nugenix Robotics, NITS</span></h3><p>Mobile manipulator testing and fish robot modeling and pose estimation research.</p></div></article>
+      </div>
+    </section>
 
-    <!-- Bootstrap JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
+    <section class="section container expertise-section" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading"><div><p class="section-kicker">Technical expertise</p><h2 id="expertise-title">Tools across the stack</h2></div></div>
+      <div class="expertise-grid">
+        <div class="expertise-group"><h3>Languages and APIs</h3><p>Python, R, C++, JavaScript, Java, MATLAB, Groovy, FastAPI, REST, Node.js, Express, Mongoose, Svelte, React, TypeScript, HTML, CSS, Bootstrap</p></div>
+        <div class="expertise-group"><h3>Cloud and systems</h3><p>AWS (EC2, Lambda, S3, Batch, SageMaker, Bedrock, Fargate, ECS, EFS, FSx, EBS, ECR), Azure, serverless, Docker, GitHub Actions, GitLab, CI/CD, NGINX, Linux</p></div>
+        <div class="expertise-group"><h3>Data and workflows</h3><p>MySQL, MongoDB, PostgreSQL, Athena, RDS, DynamoDB, DuckDB, Nextflow, Dash</p></div>
+        <div class="expertise-group"><h3>ML and engineering tools</h3><p>PyTorch, TensorFlow, Keras, OpenCV, NumPy, Pandas, MCP, ROS, Figma, Tableau, Git, Postman, VS Code, Claude Code, Cursor, Windsurf, Kiro</p></div>
+      </div>
+    </section>
+  </main>
+  <site-footer></site-footer>
 </body>
 </html>

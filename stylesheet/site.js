@@ -15,7 +15,7 @@ class SiteHeader extends HTMLElement {
     this.innerHTML = `
       <header class="site-header">
         <div class="container header-inner">
-          <a class="wordmark" href="index.html" aria-label="Sahil Bodke, home">Sahil Bodke<span class="wordmark-period">.</span></a>
+          <a class="wordmark" href="index.html" aria-label="Sahil Bodke, home">Sahil Bodke</a>
           <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span></button>
           <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">${navigation}</nav>
         </div>
@@ -88,7 +88,7 @@ customElements.define("site-footer", SiteFooter);
       "production AI systems",
       "backend engineering",
       "cloud workflows",
-      "applied machine learning",
+      "applied AI",
     ];
     let phraseIndex = 0;
     let characterIndex = phrases[phraseIndex].length;
